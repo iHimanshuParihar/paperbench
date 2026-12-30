@@ -56,7 +56,19 @@ Build for production:
 npm run build
 ```
 
+
+
+
+
+<img width="1677" height="929" alt="Screenshot 2026-12-30 at 1 23 33 PM" src="https://github.com/user-attachments/assets/6411eef6-682e-4185-9410-62a71a8e7efe" />
+<img width="1680" height="923" alt="Screenshot 2026-12-30 at 1 23 57 PM" src="https://github.com/user-attachments/assets/ce7382b4-371c-477a-bc75-4b113c28fd5f" />
+<img width="1680" height="933" alt="Screenshot 2026-12-30 at 1 24 05 PM" src="https://github.com/user-attachments/assets/339f5c29-c5dc-4bdf-b4e2-66b8422d911a" />
+<img width="1680" height="932" alt="Screenshot 2026-12-30 at 1 24 20 PM" src="https://github.com/user-attachments/assets/66fd1da1-1234-4ee2-8fc1-94d2e274ad1f" />
+<img width="1680" height="930" alt="Screenshot 2026-12-30 at 1 24 27 PM" src="https://github.com/user-attachments/assets/258927f1-001d-42dc-8834-03977a91f0ee" />
+
+
+
+<img width="1680" height="930" alt="Screenshot 2026-12-30 at 1 24 34 PM" src="https://github.com/user-attachments/assets/4633e3e5-65e0-4cdf-abce-f707f89e5b49" />
 ---
 
-## License
-MIT © [Himanshu Parihar](https://github.com/iHimanshuParihar)
+
