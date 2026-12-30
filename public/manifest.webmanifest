@@ -1,0 +1,16 @@
+{
+  "name": "Paperbench",
+  "short_name": "Paperbench",
+  "description": "100% offline, zero-upload Document, Identity, PDF & Print Utility",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0d11",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
